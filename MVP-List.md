@@ -4,7 +4,7 @@
 
 | Time Allotted | Deadline | Status |
 | --- | --- | --- |
-| 0.5 days | TBD | pending |
+| 0.5 days | tdb | pending |
 - [x]  Create rails project
 - [x]  Git repo
 - [ ]  Upload rails project to Heroku
