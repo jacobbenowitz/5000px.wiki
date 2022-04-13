@@ -7,8 +7,8 @@ Live link: [pending]
 
 ### Wiki Contents:
 
-1. [MVP List](
-2. Database Schema
-3. Sample State
-4. Frontend Routes and Components
-5. Backend Routes
+1. [MVP List](https://github.com/jacobbenowitz/5000px/wiki/MVP-List)
+2. [Database Schema](https://github.com/jacobbenowitz/5000px/wiki/Database-Schema)
+3. [Sample State](https://github.com/jacobbenowitz/5000px/wiki/Sample-State)
+4. [Frontend Routes and Components](https://github.com/jacobbenowitz/5000px/wiki/Frontend-Routes-and-Components)
+5. [Backend Routes](https://github.com/jacobbenowitz/5000px/wiki/Backend-Routes)
