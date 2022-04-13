@@ -7,7 +7,7 @@ Live link: [pending]
 
 ### Wiki Contents:
 
-1. MVP List
+1. [MVP List](
 2. Database Schema
 3. Sample State
 4. Frontend Routes and Components
