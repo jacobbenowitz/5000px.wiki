@@ -1,10 +1,28 @@
+# Minimum Viable Product Feature List
+
+- [Minimum Viable Product Feature List](#minimum-viable-product-feature-list)
+  - [1 | Hosting on Heroku](#1--hosting-on-heroku)
+  - [2 | A production README](#2--a-production-readme)
+  - [3 | User Accounts & Authentication](#3--user-accounts--authentication)
+  - [4 | Essentials](#4--essentials)
+  - [4. Post Pictures](#4-post-pictures)
+  - [5 | Follows](#5--follows)
+  - [6 | Home Feed](#6--home-feed)
+  - [7 | Profile Page](#7--profile-page)
+  - [BONUS | Tags](#bonus--tags)
+  - [BONUS | Galleries](#bonus--galleries)
+  - [BONUS | Discover](#bonus--discover)
+  - [BONUS | Search](#bonus--search)
+  - [BONUS | Notifications](#bonus--notifications)
+
 ## 1 | Hosting on Heroku
 
 *[Heroku Link](https://www.heroku.com/)*
 
-| Time Allotted | Deadline | Status |
-| --- | --- | --- |
-| 0.5 days | tdb | pending |
+| Time Allotted | Deadline | Status  |
+| ------------- | -------- | ------- |
+| 0.5 days      | tdb      | pending |
+
 - [x]  Create rails project
 - [x]  Git repo
 - [ ]  Upload rails project to Heroku
@@ -15,9 +33,10 @@ ___
 
 *[GitHub Repo](https://github.com/jacobbenowitz/5000px/)*
 
-| Time Allotted | Deadline | Status |
-| --- | --- | --- |
-| 0.5 - 1 days | tbd | pending |
+| Time Allotted | Deadline | Status  |
+| ------------- | -------- | ------- |
+| 0.5 - 1 days  | tbd      | pending |
+
 - [ ]  Brief explanation of what the app is and does
 - [ ]  Link to live site
 - [ ]  Discussion of technologies used
@@ -27,13 +46,13 @@ ___
 
 ___
 
-## 3 | User Accounts
+## 3 | User Accounts & Authentication
 
 *[Create, Read, Update, Destroy]*
 
-| Time Allotted | Deadline | Status |
-| --- | --- | --- |
-| 2 days | tbd | pending |
+| Time Allotted | Deadline | Status  |
+| ------------- | -------- | ------- |
+| 2 days        | tbd      | pending |
 
 - [ ]  Users can create new account and login with credentials
   - [ ]  [Create account with Google](https://developers.google.com/identity/sign-in/web/sign-in)
@@ -67,17 +86,19 @@ ___
 
 *[Create, Read, Update]*
 
-| Time Allotted | Deadline | Status |
-| --- | --- | --- |
-| 2 days | tbd | pending |
+| Time Allotted | Deadline | Status  |
+| ------------- | -------- | ------- |
+| 2 days        | tbd      | pending |
 
 **The essential components are:**
 
 1. Dynamic modals
 2. Main header, navigation menu and the footer
 3. Grid layout templates (CSS)
+  
+<br>
 
-- [ ]  D**ynamic modals**
+- [ ]  **Dynamic modals**
   - [ ]  Error message modal (smaller, near header)
     - [ ]  Show all errors including message if user clicks link to an unfinished feature
     - [ ]  Followers and following lists
@@ -123,9 +144,10 @@ ___
 
 *[Create, Read, Update, Destroy]*
 
-| Time Allotted | Deadline | Status |
-| --- | --- | --- |
-| 1 day | tbd | pending |
+| Time Allotted | Deadline | Status  |
+| ------------- | -------- | ------- |
+| 1 day         | tbd      | pending |
+
 - [ ]  Picture data:
   - [ ]  Image: image file (.jpeg, .jpg, .png, .raw, .gif, etc.)
   - [ ]  Title: string text required
@@ -158,9 +180,10 @@ ___
 
 *[Create, Read, Destroy]*
 
-| Time Allotted | Deadline | Status |
-| --- | --- | --- |
-| 1 day | tbd | pending |
+| Time Allotted | Deadline | Status  |
+| ------------- | -------- | ------- |
+| 1 day         | tbd      | pending |
+
 - [ ]  **Users are able to follow other users**
   - [ ]  View follower’s photos in your home feed
 - [ ]  **View count of total followers and total following**
@@ -179,9 +202,10 @@ ____
 
 *[Create, Read, Destroy]*
 
-| Time Allotted | Deadline | Status |
-| --- | --- | --- |
-| 4 day(s) | tbd | pending |
+| Time Allotted | Deadline | Status  |
+| ------------- | -------- | ------- |
+| 4 day(s)      | tbd      | pending |
+
 - [ ]  **Guest landing page**
   - [ ]  Hero image with H1 and tagline
     - [ ]  Sign up button
@@ -220,9 +244,10 @@ ___
 
 *[Create, Read, Update, Destroy]*
 
-| Time Allotted | Deadline | Status |
-| --- | --- | --- |
-| 2-3 days | tbd | pending |
+| Time Allotted | Deadline | Status  |
+| ------------- | -------- | ------- |
+| 2-3 days      | tbd      | pending |
+
 - [ ]  **Profile data:**
   - [ ]  Name (first, last) string, required
   - [ ]  location, string (city, country) optional, suggest via locationAPI
@@ -250,16 +275,16 @@ ___
 - [ ]  Smooth, bug-free navigation
 - [ ]  Adequate and appropriate seeds to demonstrate the feature
 
-
 ___
 
 ## BONUS | Tags
 
 *[Create, Read, Destroy]*
 
-| Time Allotted | Deadline | Status |
-| --- | --- | --- |
-| 1 day(s) | tbd | pending |
+| Time Allotted | Deadline | Status  |
+| ------------- | -------- | ------- |
+| 1 day(s)      | tbd      | pending |
+
 - [ ]  **Show tags on image page and they are searchable**
   - [ ]  Custom tags
   - [ ]  Category tags
@@ -273,9 +298,10 @@ ___
 
 *[Create, Read, Update, Destroy]*
 
-| Time Allotted | Deadline | Status |
-| --- | --- | --- |
-| 2 day(s) | tbd | pending |
+| Time Allotted | Deadline | Status  |
+| ------------- | -------- | ------- |
+| 2 day(s)      | tbd      | pending |
+
 - [ ]  **Allow users to create, edit, update, destroy collections of their images in a gallery format**
 - [ ]  Galleries have:
   - [ ]  Name
@@ -295,9 +321,10 @@ ___
 
 *[Create, Read, Destroy]*
 
-| Time Allotted | Deadline | Status |
-| --- | --- | --- |
-| 2 day(s) | tbd | pending |
+| Time Allotted | Deadline | Status  |
+| ------------- | -------- | ------- |
+| 2 day(s)      | tbd      | pending |
+
 - [ ]  **Discover sections include:**
   - [ ]  Popular photos
   - [ ]  Upcoming photos
@@ -320,9 +347,10 @@ ___
 
 *[Read, Update]*
 
-| Time Allotted | Deadline | Status |
-| --- | --- | --- |
-| 2 day(s) | tbd | pending |
+| Time Allotted | Deadline | Status  |
+| ------------- | -------- | ------- |
+| 2 day(s)      | tbd      | pending |
+
 - [ ]  **Search bar in header and on search results page, search for:**
   - [ ]  usernames
   - [ ]  tags
@@ -342,9 +370,10 @@ ___
 
 *[Create, Read, Destroy]*
 
-| Time Allotted | Deadline | Status |
-| --- | --- | --- |
-| _ day(s) | tbd | pending |
+| Time Allotted | Deadline | Status  |
+| ------------- | -------- | ------- |
+| _ day(s)      | tbd      | pending |
+
 - [ ]  **Send notifications to each user on account activity**
 - [ ]  Adequate styling
 - [ ]  Smooth, bug-free navigation

@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-Database schema contents:
+### Table of Contents:
 
 - [Postgres Database Schema](#postgres-database-schema)
   - [**`users`**](#users)
@@ -16,7 +16,7 @@ Database schema contents:
 *Standard Table*
 
 | column name           | data type  | details                   |
-|:----------------------|:-----------|:--------------------------|
+| :-------------------- | :--------- | :------------------------ |
 | **`id`**              | integer    | not null, primary key     |
 | **`username`**        | string     | not null, indexed, unique |
 | **`email`**           | string     | not null, indexed, unique |
@@ -50,7 +50,7 @@ Users details:
 *Standard Table with Foreign Key*
 
 | column name          | data type | details                        |
-|:---------------------|:----------|:-------------------------------|
+| :------------------- | :-------- | :----------------------------- |
 | **`id`**             | integer   | not null, primary key          |
 | **`profile_avatar`** | image     | -                              |
 | **`profile_banner`** | image     | -                              |
@@ -75,7 +75,7 @@ Profiles details:
 *Standard Table with Foreign Key*
 
 | column name       | data type  | details                        |
-|:------------------|:-----------|:-------------------------------|
+| :---------------- | :--------- | :----------------------------- |
 | **`id`**          | integer    | not null, primary key          |
 | **`title`**       | string     | not null                       |
 | **`description`** | text(1200) | -                              |
@@ -101,7 +101,7 @@ Photos details:
 *Joins Table*
 
 | column name       | data type | details                        |
-|:------------------|:----------|:-------------------------------|
+| :---------------- | :-------- | :----------------------------- |
 | **`id`**          | integer   | not null, primary key          |
 | **`follower_id`** | integer   | not null, indexed, foreign key |
 | **`followee_id`** | integer   | not null, indexed, foreign key |
@@ -121,13 +121,13 @@ Follows details:
 
 *Joins table*
 
-| column name       | data type | details                        |
-|:------------------|:----------|:-------------------------------|
-| **`id`**          | integer   | not null, primary key          |
-| **`liker_id`**    | integer   | not null, indexed, foreign key |
-| **`photo_id`**    | integer   | not null, indexed, foreign key |
-| **`created_at`**  | datetime  | not null                       |
-| **`updated_at`**  | datetime  | not null                       |
+| column name      | data type | details                        |
+| :--------------- | :-------- | :----------------------------- |
+| **`id`**         | integer   | not null, primary key          |
+| **`liker_id`**   | integer   | not null, indexed, foreign key |
+| **`photo_id`**   | integer   | not null, indexed, foreign key |
+| **`created_at`** | datetime  | not null                       |
+| **`updated_at`** | datetime  | not null                       |
 
 Likes details:
 
