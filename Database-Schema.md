@@ -1,8 +1,8 @@
-# Postgres Schema
+# Postgres Database Schema
 
-Database tables:
+Database schema contents:
 
-- [Postgres Schema](#postgres-schema)
+- [Postgres Database Schema](#postgres-database-schema)
   - [**`users`**](#users)
   - [**`profiles`**](#profiles)
   - [**`photos`**](#photos)
@@ -15,22 +15,22 @@ Database tables:
 
 *Standard Table*
 
-| column name     | data type  | details                   |
-|:----------------|:-----------|:--------------------------|
-| id              | integer    | not null, primary key     |
-| username        | string     | not null, indexed, unique |
-| email           | string     | not null, indexed, unique |
-| password_digest | string     | not null                  |
-| session_token   | string     | not null, indexed, unique |
-| first_name      | string     | not null                  |
-| last_name       | string     | not null                  |
-| birthday        | date       | -                         |
-| city            | string     | -                         |
-| country         | string     | -                         |
-| about           | text(1200) | -                         |
-| gender          | string     | -                         |
-| created_at      | datetime   | not null                  |
-| updated_at      | datetime   | not null                  |
+| column name           | data type  | details                   |
+|:----------------------|:-----------|:--------------------------|
+| **`id`**              | integer    | not null, primary key     |
+| **`username`**        | string     | not null, indexed, unique |
+| **`email`**           | string     | not null, indexed, unique |
+| **`password_digest`** | string     | not null                  |
+| **`session_token`**   | string     | not null, indexed, unique |
+| **`first_name`**      | string     | not null                  |
+| **`last_name`**       | string     | not null                  |
+| **`birthday`**        | date       | -                         |
+| **`city`**            | string     | -                         |
+| **`country`**         | string     | -                         |
+| **`about`**           | text(1200) | -                         |
+| **`gender`**          | string     | -                         |
+| **`created_at`**      | datetime   | not null                  |
+| **`updated_at`**      | datetime   | not null                  |
 
 Users details:
 
@@ -50,18 +50,18 @@ ___
 
 *Standard Table with Foreign Key*
 
-| column name    | data type | details                        |
-|:---------------|:----------|:-------------------------------|
-| id             | integer   | not null, primary key          |
-| profile_avatar | image     | -                              |
-| profile_banner | image     | -                              |
-| website_url    | string    | -                              |
-| instagram_url  | string    | -                              |
-| lenses         | string    | -                              |
-| cameras        | string    | -                              |
-| user_id        | string    | not null, indexed, foreign key |
-| created_at     | datetime  | not null                       |
-| updated_at     | datetime  | not null                       |
+| column name          | data type | details                        |
+|:---------------------|:----------|:-------------------------------|
+| **`id`**             | integer   | not null, primary key          |
+| **`profile_avatar`** | image     | -                              |
+| **`profile_banner`** | image     | -                              |
+| **`website_url`**    | string    | -                              |
+| **`instagram_url`**  | string    | -                              |
+| **`lenses`**         | string    | -                              |
+| **`cameras`**        | string    | -                              |
+| **`user_id`**        | string    | not null, indexed, foreign key |
+| **`created_at`**     | datetime  | not null                       |
+| **`updated_at`**     | datetime  | not null                       |
 
 Profiles details:
 
@@ -76,17 +76,17 @@ ___
 
 *Standard Table with Foreign Key*
 
-| column name | data type  | details                        |
-|:------------|:-----------|:-------------------------------|
-| id          | integer    | not null, primary key          |
-| title       | string     | not null                       |
-| description | text(1200) | -                              |
-| location    | string     | -                              |
-| camera      | string     | -                              |
-| lens        | string     | -                              |
-| user_id     | string     | not null, indexed, foreign key |
-| created_at  | datetime   | not null                       |
-| updated_at  | datetime   | not null                       |
+| column name       | data type  | details                        |
+|:------------------|:-----------|:-------------------------------|
+| **`id`**          | integer    | not null, primary key          |
+| **`title`**       | string     | not null                       |
+| **`description`** | text(1200) | -                              |
+| **`location`**    | string     | -                              |
+| **`camera`**      | string     | -                              |
+| **`lens`**        | string     | -                              |
+| **`user_id`**     | string     | not null, indexed, foreign key |
+| **`created_at`**  | datetime   | not null                       |
+| **`updated_at`**  | datetime   | not null                       |
 
 Photos details:
 
@@ -103,13 +103,13 @@ ___
 
 *Joins Table*
 
-| column name | data type | details                        |
-|:------------|:----------|:-------------------------------|
-| id          | integer   | not null, primary key          |
-| follower_id | integer   | not null, indexed, foreign key |
-| followee_id | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name       | data type | details                        |
+|:------------------|:----------|:-------------------------------|
+| **`id`**          | integer   | not null, primary key          |
+| **`follower_id`** | integer   | not null, indexed, foreign key |
+| **`followee_id`** | integer   | not null, indexed, foreign key |
+| **`created_at`**  | datetime  | not null                       |
+| **`updated_at`**  | datetime  | not null                       |
 
 Follows details:
 
@@ -125,13 +125,13 @@ ___
 
 *Joins table*
 
-| column name | data type | details                        |
-|:------------|:----------|:-------------------------------|
-| id          | integer   | not null, primary key          |
-| liker_id    | integer   | not null, indexed, foreign key |
-| photo_id    | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name       | data type | details                        |
+|:------------------|:----------|:-------------------------------|
+| **`id`**          | integer   | not null, primary key          |
+| **`liker_id`**    | integer   | not null, indexed, foreign key |
+| **`photo_id`**    | integer   | not null, indexed, foreign key |
+| **`created_at`**  | datetime  | not null                       |
+| **`updated_at`**  | datetime  | not null                       |
 
 Likes details:
 
