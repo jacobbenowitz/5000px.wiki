@@ -34,14 +34,14 @@ Database schema contents:
 
 Users details:
 
-- index on username, unique: true
-- index on email, unique: true
-- index on session_token, unique: true
-- gender verified: Male, Female, Not specified (default)
-- has_many photos
-- has_many likes
-- has_many follows
-- has_many followers
+- index on `username, unique: true`
+- index on `email, unique: true`
+- index on `session_token, unique: true`
+- `gender` verified: Male, Female, Not specified (default)
+- `has_many photos`
+- `has_many likes`
+- `has_many follows`
+- `has_many followers`
 
 ___
 <br>
@@ -65,9 +65,9 @@ ___
 
 Profiles details:
 
-- index on user_id
-- user_id references users
-- belongs_to user
+- index on `user_id`
+- `user_id` references users
+- `belongs_to user`
 
 ___
 <br>
@@ -90,11 +90,11 @@ ___
 
 Photos details:
 
-- index on user_id
-- user_id references users
-- belongs_to user
-- has_many likes
-- has_many likers
+- index on `user_id`
+- `user_id` references `users`
+- `belongs_to user`
+- `has_many likes`
+- `has_many likers`
 
 ___
 <br>
@@ -113,10 +113,10 @@ ___
 
 Follows details:
 
-- index on follower_id and followee_id, unqiue: true
-- follower_id and followee_id references users
-- belongs_to follower
-- belongs_to followee
+- index on `follower_id` and `followee_id`, `unqiue: true`
+- `follower_id` and `followee_id` references `users`
+- `belongs_to follower`
+- `belongs_to followee`
 
 ___
 <br>
@@ -135,8 +135,8 @@ ___
 
 Likes details:
 
-- index on liker_id and photo_id, unique: true
-- photo_id references photos
-- liker_id references users
-- belongs_to liker
-- belongs_to photo
+- index on `[:liker_id, :photo_id], unique: true`
+- `photo_id` references `photos`
+- `liker_id` references `users`
+- `belongs_to liker`
+- `belongs_to photo`
