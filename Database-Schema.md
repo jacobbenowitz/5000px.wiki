@@ -43,7 +43,6 @@ Users details:
 - `has_many follows`
 - `has_many followers`
 
-___
 <br>
 
 ## **`profiles`**
@@ -69,7 +68,6 @@ Profiles details:
 - `user_id` references users
 - `belongs_to user`
 
-___
 <br>
 
 ## **`photos`**
@@ -96,7 +94,6 @@ Photos details:
 - `has_many likes`
 - `has_many likers`
 
-___
 <br>
 
 ## **`follows`**
@@ -118,7 +115,6 @@ Follows details:
 - `belongs_to follower`
 - `belongs_to followee`
 
-___
 <br>
 
 ## **`likes`**
