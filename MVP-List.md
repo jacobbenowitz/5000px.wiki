@@ -5,10 +5,11 @@
   - [2 | A production README](#2--a-production-readme)
   - [3 | User Accounts & Authentication](#3--user-accounts--authentication)
   - [4 | Essentials](#4--essentials)
-  - [4. Post Pictures](#4-post-pictures)
-  - [5 | Follows](#5--follows)
-  - [6 | Home Feed](#6--home-feed)
-  - [7 | Profile Page](#7--profile-page)
+  - [5 | Post Pictures](#5--post-pictures)
+  - [6 | Follows](#6--follows)
+  - [7 | Landing Page & Home Feed](#7--landing-page--home-feed)
+  - [8 | Profile Page](#8--profile-page)
+  - [9 | Comments](#9--comments)
   - [BONUS | Tags](#bonus--tags)
   - [BONUS | Galleries](#bonus--galleries)
   - [BONUS | Discover](#bonus--discover)
@@ -20,7 +21,7 @@
 *[Heroku Link](https://www.heroku.com/)*
 
 | Time Allotted | Deadline | Status  |
-| ------------- | -------- | ------- |
+| :------------ | :------- | :------ |
 | 0.5 days      | tdb      | pending |
 
 - [x]  Create rails project
@@ -34,7 +35,7 @@ ___
 *[GitHub Repo](https://github.com/jacobbenowitz/5000px/)*
 
 | Time Allotted | Deadline | Status  |
-| ------------- | -------- | ------- |
+| :------------ | :------- | :------ |
 | 0.5 - 1 days  | tbd      | pending |
 
 - [ ]  Brief explanation of what the app is and does
@@ -51,33 +52,23 @@ ___
 *[Create, Read, Update, Destroy]*
 
 | Time Allotted | Deadline | Status  |
-| ------------- | -------- | ------- |
+| :------------ | :------- | :------ |
 | 2 days        | tbd      | pending |
 
 - [ ]  Users can create new account and login with credentials
-  - [ ]  [Create account with Google](https://developers.google.com/identity/sign-in/web/sign-in)
-  - [ ]  Data for each user:
-    - [ ]  Name (first, last) string, required
-    - [ ]  location, string (city, country) optional, suggest via locationAPI
-    - [ ]  Follow button, trigger followUser listener
-    - [ ]  Bio, string text optional
-    - [ ]  Followers, integer
-    - [ ]  Following, integer
-    - [ ]  Total likes (user’s content), integer
-    - [ ]  Total impressions (user’s content), integer
-    - [ ]  Social links (user), with icons of social site
-    - [ ]  Profile image (crop to avatar)
-    - [ ]  Banner image
-    - [ ]  Share profile icons, links
-- [ ]  Users can edit their account details
-  - [ ]  Username, email, name, birthday, gender
-  - [ ]  Bonus: cameras, lenses, membership
 - [ ]  **User authentication**
 - [ ]  **Guest/demo login option**
+- [ ]  [User can create an account with Google](https://developers.google.com/identity/sign-in/web/sign-in)
+- [ ]  Users can edit their account details
+  - [ ]  username, first and last name, email, bio, social links, profile image, banner image, birthday, and gender
+  - [ ]  Bonus: cameras, lenses, membership
 - [ ]  Adequate styling
   - [ ]  [Login page](https://500px.com/login)
   - [ ]  [Signup page](https://500px.com/signup)
 - [ ]  Smooth, bug-free navigation
+  - [ ]  Creating a new account
+  - [ ]  Logging in
+  - [ ]  User settings page, forms
 - [ ]  Adequate and appropriate seeds to demonstrate the feature
 
 ___
@@ -87,7 +78,7 @@ ___
 *[Create, Read, Update]*
 
 | Time Allotted | Deadline | Status  |
-| ------------- | -------- | ------- |
+| :------------ | :------- | :------ |
 | 2 days        | tbd      | pending |
 
 **The essential components are:**
@@ -103,26 +94,15 @@ ___
     - [ ]  Show all errors including message if user clicks link to an unfinished feature
     - [ ]  Followers and following lists
     - [ ]  Discount modals (Upgrade now on top of home feed)
-- [ ]  **Main header, navigation**
+- [ ]  **Main navigation header**
   - [ ]  Site logo**
   - [ ]  Navigation links:
-    - [ ]  Discover (dropdown)**
-    - [ ]  Licensing (dropdown)
-    - [ ]  NFT Vault [new]
-    - [ ]  Memberships
-    - [ ]  Quests
-    - [ ]  Blog
-  - [ ]  Search bar**
+    - [ ]  Dropdowns: Discover, Licensing
+    - [ ]  Links: NFT Vault, Memberships, Quests, Blog
+  - [ ]  **Search bar**
   - [ ]  Icons:
-    - [ ]  User account (dropdown menu links)
-      - [ ]  Profile
-      - [ ]  Portfolio
-      - [ ]  Galleries
-      - [ ]  Liked photos
-      - [ ]  Settings
-      - [ ]  Logout
-    - [ ]  Messenger
-    - [ ]  Notifications
+    - [ ]  User account (dropdown)
+    - [ ]  Profile, Portfolio, Galleries, Liked photos, Settings, Logout, Messenger, Notifications
   - [ ]  Upload photo button**
 - [ ]  **Grid layout templates (CSS)**
   - [ ]  Responsive masonry full-width layout for images
@@ -140,7 +120,7 @@ ___
 
 ___
 
-## 4. Post Pictures
+## 5 | Post Pictures
 
 *[Create, Read, Update, Destroy]*
 
@@ -148,24 +128,12 @@ ___
 | ------------- | -------- | ------- |
 | 1 day         | tbd      | pending |
 
-- [ ]  Picture data:
-  - [ ]  Image: image file (.jpeg, .jpg, .png, .raw, .gif, etc.)
-  - [ ]  Title: string text required
-  - [ ]  Description: string text optional
-  - [ ]  Date taken: date (MM/DD/YYYY) optional
-  - [ ]  Timestamps: dateTime required
-  - [ ]  Location: address (window) optional
-  - [ ]  Camera settings:
-    - [ ]  Camera body (brand, model)
-    - [ ]  Lens (brand, model, F-stop)
-  - [ ]  Image camera settings:
-    - [ ]  Lens mm (ex. 50mm)
-    - [ ]  F-stop (ex. f/5.6)
-    - [ ]  Shutter speed (ex. 1/250s)
-    - [ ]  ISO (ex. 100)
-  - [ ]  User ID (poster)
+- [ ]  **Users can upload and post pictures**
+- [ ]  **Users can view pictures**
+- [ ]  **Users can edit and delete their own photos**
 - [ ]  Adequate styling
   - [ ]  Image viewer on show page
+  - [ ]  Image uploader and editor
   - [ ]  Fullscreen option
   - [ ]  Details below image
     - [ ]  Profile info
@@ -176,7 +144,7 @@ ___
 
 ___
 
-## 5 | Follows
+## 6 | Follows
 
 *[Create, Read, Destroy]*
 
@@ -198,7 +166,7 @@ ___
 
 ____
 
-## 6 | Home Feed
+## 7 | Landing Page & Home Feed
 
 *[Create, Read, Destroy]*
 
@@ -207,23 +175,21 @@ ____
 | 4 day(s)      | tbd      | pending |
 
 - [ ]  **Guest landing page**
-  - [ ]  Hero image with H1 and tagline
-    - [ ]  Sign up button
+  - [ ]  Hero image with H1, tagline, sign up button
   - [ ]  What makes us different
-    - [ ]  *Change this to info about the project?*
-    - [ ]  4 columns of info
+    - [ ]  *Change this to info about the project*
   - [ ]  Get the app
   - [ ]  Editors Choice
   - [ ]  Join our community today
 - [ ]  **User Home Feed**
-  - [ ]  Upgrade now banner
-  - [ ]  Followed users content
-    - [ ]  Recent posts
-    - [ ]  Recent galleries
-  - [ ]  Featured photographers carousel, cards have:
+  - [ ]  Upgrade now banner / modal
+  - [ ]  Featured users carousel, cards have:
     - [ ]  3 featured photos in a row
     - [ ]  Profile image, name, location
     - [ ]  Follow button
+  - [ ]  Followed users content
+    - [ ]  Recent posts
+    - [ ]  Recent galleries
   - [ ]  Explore the community, cards have:
     - [ ]  Icon symbolizing collection
     - [ ]  Collection name
@@ -240,31 +206,27 @@ ____
 
 ___
 
-## 7 | Profile Page
+## 8 | Profile Page
 
 *[Create, Read, Update, Destroy]*
 
 | Time Allotted | Deadline | Status  |
-| ------------- | -------- | ------- |
+| :------------ | :------- | :------ |
 | 2-3 days      | tbd      | pending |
 
-- [ ]  **Profile data:**
-  - [ ]  Name (first, last) string, required
-  - [ ]  location, string (city, country) optional, suggest via locationAPI
-  - [ ]  Follow button, trigger followUser listener
-  - [ ]  Bio, string text optional
-  - [ ]  Followers, integer
-  - [ ]  Following, integer
-  - [ ]  Total likes (user’s content), integer
-  - [ ]  Total impressions (user’s content), integer
-  - [ ]  Social links (user), with icons of social site
-  - [ ]  Banner image
+- [ ]  **Users have a profile page**
   - [ ]  Profile image
-  - [ ]  Share profile icons, links
+  - [ ]  Banner image
+  - [ ]  :ocation (city, country)
+  - [ ]  Follow button
+  - [ ]  Bio
+  - [ ]  Followers
+  - [ ]  Following
+  - [ ]  Total likes (user’s content)
+  - [ ]  Social links
 - [ ]  **Nav menu for user’s:**
   - [ ]  Photos (default)
   - [ ]  Galleries
-  - [ ]  Groups
   - [ ]  Licensing
 - [ ]  Adequate styling
   - [ ]  Banner image and profile image
@@ -277,12 +239,26 @@ ___
 
 ___
 
+## 9 | Comments
+
+*[Create, Read, Destroy]*
+
+| Time Allotted | Deadline | Status  |
+| :------------ | :------- | :------ |
+| 1 day         | tbd      | pending |
+
+- [ ]  **Users are able to comment on photos**
+- [ ]  Users are able to delete their comments
+- [ ]  Comments appear on the image show page
+
+___
+
 ## BONUS | Tags
 
 *[Create, Read, Destroy]*
 
 | Time Allotted | Deadline | Status  |
-| ------------- | -------- | ------- |
+| :------------ | :------- | :------ |
 | 1 day(s)      | tbd      | pending |
 
 - [ ]  **Show tags on image page and they are searchable**
@@ -299,7 +275,7 @@ ___
 *[Create, Read, Update, Destroy]*
 
 | Time Allotted | Deadline | Status  |
-| ------------- | -------- | ------- |
+| :------------ | :------- | :------ |
 | 2 day(s)      | tbd      | pending |
 
 - [ ]  **Allow users to create, edit, update, destroy collections of their images in a gallery format**
@@ -322,7 +298,7 @@ ___
 *[Create, Read, Destroy]*
 
 | Time Allotted | Deadline | Status  |
-| ------------- | -------- | ------- |
+| :------------ | :------- | :------ |
 | 2 day(s)      | tbd      | pending |
 
 - [ ]  **Discover sections include:**
@@ -348,7 +324,7 @@ ___
 *[Read, Update]*
 
 | Time Allotted | Deadline | Status  |
-| ------------- | -------- | ------- |
+| :------------ | :------- | :------ |
 | 2 day(s)      | tbd      | pending |
 
 - [ ]  **Search bar in header and on search results page, search for:**
@@ -371,7 +347,7 @@ ___
 *[Create, Read, Destroy]*
 
 | Time Allotted | Deadline | Status  |
-| ------------- | -------- | ------- |
+| :------------ | :------- | :------ |
 | _ day(s)      | tbd      | pending |
 
 - [ ]  **Send notifications to each user on account activity**

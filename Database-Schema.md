@@ -5,6 +5,7 @@
   - [**`Users`**](#users)
   - [**`Profiles`**](#profiles)
   - [**`Photos`**](#photos)
+  - [**`Comments`**](#comments)
   - [**`Follows`**](#follows)
   - [**`PhotoLikes`**](#photolikes)
   - [**`UserProfiles`**](#userprofiles)
@@ -28,12 +29,12 @@
 
 `Users` details:
 
-- index on `username, unique: true`
-- index on `email, unique: true`
-- index on `session_token, unique: true`
+- indexed on `username, unique: true`
+- indexed on `session_token, unique: true`
 - `gender inclusion: { in: ['Male', 'Female', 'Not specified']}`
 - `has_many photos`
 - `has_many likes`
+- `has_many comments`
 - `has_many follows`
 - `has_many followers`
 - `has_many userPhotos`
@@ -67,7 +68,7 @@
 
 `Profiles` details:
 
-- index on `user_id`
+- indexed on `user_id`
 - `user_id` references `Users`
 - `belongs_to user`
 
@@ -91,11 +92,34 @@
 
 `Photos` details:
 
-- index on `user_id`
+- indexed on `user_id`
 - `user_id` references `Users`
 - `belongs_to user`
 - `has_many likes`
 - `has_many likers`
+
+<br>
+
+## **`Comments`**
+
+*Standard Table with Foreign Keys*
+
+| column name | data type  | details                        |
+| ----------- | ---------- | ------------------------------ |
+| id          | integer    | not null, primary key          |
+| body        | text(1200) | not null                       |
+| photo_id    | integer    | not null, indexed, foreign key |
+| user_id     | string     | not null, indexed, foreign key |
+| created_at  | datetime   | not null                       |
+| updated_at  | datetime   | not null                       |
+
+`Comments` details:
+
+- indexed on `user_id` and `photo_id`
+- `user_id` references `Users`
+- `photo_id` references `Photos`
+- `belongs_to user`
+- `belongs_to photo`
 
 <br>
 

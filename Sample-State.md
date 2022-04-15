@@ -2,78 +2,67 @@
 {
   entities: {
     users : {
-      byId : {
-        'user1' : {
-          id : 'user1',
-          username : 'applesauce',
-          profile : 'profile1'
-          photos : [photo1, ...]
-          followers : [user2, ...]
-          following : [user3, ...]
-        },
-        ...
+      1 : {
+        id : 1,
+        username : 'johndoe',
+        photos : [8, 11, 32, 41, ...],
+        followers : [3, 15, ...],
+        following : [2, 12, 14, ...] 
       },
-      allUsers: ['user1', ...] 
+      allUsers : [1, 2, 3, ...] 
     },
     photos : {
-      byId : {
-        'photo1' : {
-          id : 'photo1',
-          url : '/app/uploads/id/.../photo-name.jpeg', // correct path syntax?
-          title : 'Untitled',
-          description : '.......'
-          location : 'New York City', // how to store? use API?
-          poster : 'user1',
-          likes : ['like1', ...]
-        },
-        ...
+      11 : {
+        id : 11,
+        image : '../id/photo-name.jpg', // use AWS
+        title : 'Mesmerizing sunset',
+        description : 'This sunset captures the profound beauty of mother nature'
+        location : 'Montauk',
+        userId : 24,
+        likeIds : [11, 25, 42, ...]
       },
-      allPhotos: ['photo1', ...]
+      allPhotos : [1, 2, 3, ...]
     },
-    // do I need all join tables here?
-    userProfiles : {
-      byId : {
-        'id1' : {
-          id : 'id1',
-          profile : 'profile1'
-          user : 'user1',
-        }, 
-        ...
+    comments : {
+      8 : {
+        id : 8,
+        body : 'Great job on the composition, but the edit...',
+        userId : 24,
+        photoId : 21
       },
-      allProfiles : ['id1', ...]
+      allComments : [1, 2, 3, ...]
+    },
+    userProfiles : {
+      14 : {
+        id : 14,
+        profile : 'profile1'
+        user : 'user1',
+        createdAt : '04-14-22'
+      }, 
+      allProfiles : [14, ...]
     },
     userPhotos : {
-      byId : {
-        'id1' : {
-          id : 'id1',
-          photo : 'photo1'
-          poster : 'user1',
-        }, 
-        ...
-      },
-      allPhotos : ['id1', ...],
+      15 : {
+        id : 15,
+        photo : 11,
+        poster : 2,
+      }
     },
     userFollows : {
-      byId : {
-        'follow1' : {
-          id : 'follow1',
-          follower : 'user1',
-          followee : 'user2'
-        }, 
-      ...
-      },
-      allFollows : ['follow1', ...]
+      45 : {
+        id : 45,
+        follower : 3,
+        followee : 1
+      }
     },
     photoLikes : {
       byId: {
-        'like1' : {
-          id : 'like1',
-          liker : 'user2',
-          photo : 'photo1'
-        },
-        ...
-      },
-      allLikes : ['like1', ...]
+        32 : {
+          id : 32,
+          liker : 11,
+          photo : 49
+        }
+      }
     }
   },
   ui : {
@@ -108,7 +97,7 @@
     ]
   },
   currentSession: { 
-    user : 'user1' 
+    user : 23 
   }
 }
 ```
