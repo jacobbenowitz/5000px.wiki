@@ -31,7 +31,7 @@ Users details:
 - index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
-- `gender` verified: Male, Female, Not specified (default)
+- `gender` inclusion in: Male, Female, Not specified (default)
 - `has_many photos`
 - `has_many likes`
 - `has_many follows`
@@ -92,7 +92,7 @@ Profiles details:
 Photos details:
 
 - index on `user_id`
-- `user_id` references `users`
+- `user_id` references `Users`
 - `belongs_to user`
 - `has_many likes`
 - `has_many likers`
@@ -114,7 +114,7 @@ Photos details:
 Follows details:
 
 - index on `follower_id` and `followee_id`, `unqiue: true`
-- `follower_id` and `followee_id` references `users`
+- `follower_id` and `followee_id` references `Users`
 - `belongs_to follower`
 - `belongs_to followee`
 
@@ -135,8 +135,8 @@ Follows details:
 Likes details:
 
 - index on `[:liker_id, :photo_id], unique: true`
-- `photo_id` references `photos`
-- `liker_id` references `users`
+- `photo_id` references `Photos`
+- `liker_id` references `Users`
 - `belongs_to liker`
 - `belongs_to photo`
 
@@ -156,6 +156,8 @@ Likes details:
 user_profiles details:
 
 - indexed on `user_id`
+- `profile_id` references `Profiles`
+- `liker_id` references `Users`
 
 
 ## **`UserPhotos`**
@@ -173,3 +175,5 @@ user_profiles details:
 user_photos details:
 
 - indexed on `user_id`
+- `photo_id` references `Photos`
+- `user_id` references `Users`
