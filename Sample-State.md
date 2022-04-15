@@ -28,7 +28,6 @@
       },
       allPhotos: ['photoId1', ...]
     },
-  // all joins table relations
     userProfiles : {
       byId : {
         'id1' : {
@@ -37,51 +36,69 @@
           profileId : 'profileId1'
         }, 
         ...
-        // consider adding allProfiles: ['id1', ...] for all joins
       },
       allProfiles : ['id1', ...]
     }
     userPhotos : {
-      'photoId1' : {
-        id : 'photoId1',
-        userId : 'userId1',
-        photoId : 'userId2'
-      }, 
-      ...
+      byId : {
+        'id1' : {
+          id : 'id1',
+          userId : 'userId1',
+          photoId : 'photoId1'
+        }, 
+        ...
+      },
+      allPhotos : ['id1', ...],
+    }
     userFollows : {
-      'followId1' : {
-        id : 'followId1',
-        followerId : 'userId1',
-        followeeId : 'userId2'
-      }, 
+      byId : {
+        'followId1' : {
+          id : 'followId1',
+          followerId : 'userId1',
+          followeeId : 'userId2'
+        }, 
       ...
+      },
+      allFollows : ['followId1', ...]
     },
     photoLikes : {
-      'likeId1' : {
-        id : 'likeId1',
-        likerId : 'userId2',
-        photoId : 'photoId1'
+      byId: {
+        'likeId1' : {
+          id : 'likeId1',
+          likerId : 'userId2',
+          photoId : 'photoId1'
+        },
+        ...
       },
-      ...
+      allLikes : ['likeId1', ...]
     },
   },
   ui : {
-    loading : true/false,
-    animation: true/false,
-    modal: true/false
+    guestMode : true/false,
+    mobileUi : true/false
+    lazyLoadingAnimation : true/false,
+    loadingSpinner : true/false,
+    modalOpen : true/false,
+    uiError : true/false,
   }
   errors : {
-    loginForm: [
-      'Incorrect username and/or password.', 
+    loginForm : [
+      'Incorrect username and/or password', 
+      'Field cannot be blank'
+      'Passwords do not match'
+      'Invalid email address'
+      ],
+    photoForm : [
+      'Image too large, maximum size is 150MB', 
+      'Required file type, supported files: .png, .jpg, .jpeg',
       'Field cannot be blank'
       ],
-    photoForm: [
-      'Image too large, maximum size is 10MB', 
-      'Required file type, supported files: .png, .jpg, .jpeg'
-      ],
-    featureMissing: [
+    featureMissing : [
       'This feature is still in development, sorry!'
       ]
+    membersOnly : [
+      'Join the 5000px community',
+    ]
   },
   currentSession: { 
     user : 'userId1' 
