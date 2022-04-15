@@ -4,17 +4,17 @@
 
 - [Postgres Database Schema](#postgres-database-schema)
     - [Table of Contents:](#table-of-contents)
-  - [**`users`**](#users)
-  - [**`profiles`**](#profiles)
-  - [**`photos`**](#photos)
-  - [**`follows`**](#follows)
-  - [**`likes`**](#likes)
-  - [**`user_profiles`**](#user_profiles)
-  - [**`user_photos`**](#user_photos)
+  - [**`Users`**](#users)
+  - [**`Profiles`**](#profiles)
+  - [**`Photos`**](#photos)
+  - [**`Follows`**](#follows)
+  - [**`PhotoLikes`**](#photolikes)
+  - [**`UserProfiles`**](#userprofiles)
+  - [**`UserPhotos`**](#userphotos)
   
 <br>
 
-## **`users`**
+## **`Users`**
 
 *Standard Table*
 
@@ -43,7 +43,7 @@ Users details:
 
 <br>
 
-## **`profiles`**
+## **`Profiles`**
 
 *Standard Table with Foreign Key*
 
@@ -75,7 +75,7 @@ Profiles details:
 
 <br>
 
-## **`photos`**
+## **`Photos`**
 
 *Standard Table with Foreign Key*
 
@@ -101,7 +101,7 @@ Photos details:
 
 <br>
 
-## **`follows`**
+## **`Follows`**
 
 *Joins Table*
 
@@ -122,7 +122,7 @@ Follows details:
 
 <br>
 
-## **`likes`**
+## **`PhotoLikes`**
 
 *Joins table*
 
@@ -143,7 +143,7 @@ Likes details:
 - `belongs_to photo`
 
 
-## **`user_profiles`**
+## **`UserProfiles`**
 
 *Joins table*
 
@@ -160,7 +160,7 @@ user_profiles details:
 - indexed on `user_id`
 
 
-## **`user_photos`**
+## **`UserPhotos`**
 
 *Joins table*
 
