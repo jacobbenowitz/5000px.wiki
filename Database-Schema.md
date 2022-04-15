@@ -2,6 +2,8 @@
 
 ### Table of Contents:
 
+- [Postgres Database Schema](#postgres-database-schema)
+    - [Table of Contents:](#table-of-contents)
   - [**`Users`**](#users)
   - [**`Profiles`**](#profiles)
   - [**`Photos`**](#photos)
@@ -26,12 +28,12 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-Users details:
+`Users` details:
 
 - index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
-- `gender` inclusion in: Male, Female, Not specified (default)
+- `gender inclusion: { in: ['Male', 'Female', 'Not specified']}`
 - `has_many photos`
 - `has_many likes`
 - `has_many follows`
@@ -65,10 +67,10 @@ Users details:
 | created_at     | datetime   | not null                       |
 | updated_at     | datetime   | not null                       |
 
-Profiles details:
+`Profiles` details:
 
 - index on `user_id`
-- `user_id` references users
+- `user_id` references `Users`
 - `belongs_to user`
 
 <br>
@@ -89,7 +91,7 @@ Profiles details:
 | **`created_at`**  | datetime   | not null                       |
 | **`updated_at`**  | datetime   | not null                       |
 
-Photos details:
+`Photos` details:
 
 - index on `user_id`
 - `user_id` references `Users`
@@ -111,7 +113,7 @@ Photos details:
 | **`created_at`**  | datetime  | not null                       |
 | **`updated_at`**  | datetime  | not null                       |
 
-Follows details:
+`Follows` details:
 
 - index on `follower_id` and `followee_id`, `unqiue: true`
 - `follower_id` and `followee_id` references `Users`
@@ -132,7 +134,7 @@ Follows details:
 | **`created_at`** | datetime  | not null                       |
 | **`updated_at`** | datetime  | not null                       |
 
-Likes details:
+`Likes` details:
 
 - index on `[:liker_id, :photo_id], unique: true`
 - `photo_id` references `Photos`
@@ -153,11 +155,11 @@ Likes details:
 | **`created_at`** | datetime  | not null                       |
 | **`updated_at`** | datetime  | not null                       |
 
-user_profiles details:
+`UserProfiles` details:
 
 - indexed on `user_id`
-- `profile_id` references `Profiles`
-- `liker_id` references `Users`
+- `profile_id `references `Profiles`
+- `user_id` references `Users`
 
 
 ## **`UserPhotos`**
@@ -172,8 +174,8 @@ user_profiles details:
 | **`created_at`** | datetime  | not null                       |
 | **`updated_at`** | datetime  | not null                       |
 
-user_photos details:
+`UserPhotos` details:
 
 - indexed on `user_id`
-- `photo_id` references `Photos`
+- `photo_id `references `Photos`
 - `user_id` references `Users`
