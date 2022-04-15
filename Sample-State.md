@@ -16,12 +16,12 @@
         id : 11,
         image : '../id/photo-name.jpg', // use AWS
         title : 'Mesmerizing sunset',
-        description : 'This sunset captures the profound beauty of mother nature'
+        description : 'This sunset captures the profound beauty of mother nature',
         location : 'Montauk',
+        createdAt : '01-11-22'
         userId : 24,
         likeIds : [11, 25, 42, ...],
         commentIds : [4, 8, 12, 55, ...],
-        createdAt : '01-11-22'
       },
       allPhotos : [1, 2, 3, ...]
     },
@@ -39,10 +39,10 @@
       14 : {
         id : 14,
         profile : 'profile1'
-        user : 'user1',
+        user : 1,
         createdAt : '04-14-22'
       }, 
-      allProfiles : [14, ...]
+      allProfiles : [1, 2, 3, ...]
     },
     userPhotos : {
       15 : {
@@ -67,12 +67,12 @@
     }
   },
   ui : {
-    guestMode : true/false,
-    mobileUi : true/false,
-    lazyLoadingAnimation : true/false,
-    loadingSpinner : true/false,
+    guestMode : true/false, // logged_in?
+    mobileUi : true/false, // media_query
+    lazyLoadingAnimation : true/false, // gallery lazy-load
+    loadingSpinner : true/false, // DOM loading
     modalOpen : true/false,
-    uiError : true/false
+    uiError : true/false // catch any fatal errors
   },
   errors : {
     loginForm : 
