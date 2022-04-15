@@ -58,13 +58,13 @@ ___
 - [ ]  Users can create new account and login with credentials
 - [ ]  **User authentication**
 - [ ]  **Guest/demo login option**
-- [ ]  [User can create an account with Google](https://developers.google.com/identity/sign-in/web/sign-in)
+- [ ]  User can [create an account with Google](https://developers.google.com/identity/sign-in/web/sign-in)
 - [ ]  Users can edit their account details
   - [ ]  username, first and last name, email, bio, social links, profile image, banner image, birthday, and gender
   - [ ]  Bonus: cameras, lenses, membership
 - [ ]  Adequate styling
-  - [ ]  [Login page](https://500px.com/login)
-  - [ ]  [Signup page](https://500px.com/signup)
+  - [ ]  Login page]
+  - [ ]  Signup page
 - [ ]  Smooth, bug-free navigation
   - [ ]  Creating a new account
   - [ ]  Logging in
@@ -125,7 +125,7 @@ ___
 *[Create, Read, Update, Destroy]*
 
 | Time Allotted | Deadline | Status  |
-| ------------- | -------- | ------- |
+| :------------ | :------- | :------ |
 | 1 day         | tbd      | pending |
 
 - [ ]  **Users can upload and post pictures**
@@ -149,7 +149,7 @@ ___
 *[Create, Read, Destroy]*
 
 | Time Allotted | Deadline | Status  |
-| ------------- | -------- | ------- |
+| :------------ | :------- | :------ |
 | 1 day         | tbd      | pending |
 
 - [ ]  **Users are able to follow other users**
@@ -171,7 +171,7 @@ ____
 *[Create, Read, Destroy]*
 
 | Time Allotted | Deadline | Status  |
-| ------------- | -------- | ------- |
+| :------------ | :------- | :------ |
 | 4 day(s)      | tbd      | pending |
 
 - [ ]  **Guest landing page**

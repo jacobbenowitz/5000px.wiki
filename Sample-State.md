@@ -19,7 +19,9 @@
         description : 'This sunset captures the profound beauty of mother nature'
         location : 'Montauk',
         userId : 24,
-        likeIds : [11, 25, 42, ...]
+        likeIds : [11, 25, 42, ...],
+        commentIds : [4, 8, 12, 55, ...],
+        createdAt : '01-11-22'
       },
       allPhotos : [1, 2, 3, ...]
     },
@@ -28,7 +30,8 @@
         id : 8,
         body : 'Great job on the composition, but the edit...',
         userId : 24,
-        photoId : 21
+        photoId : 21,
+        createdAt : '02-20-22'
       },
       allComments : [1, 2, 3, ...]
     },
@@ -56,12 +59,10 @@
       }
     },
     photoLikes : {
-      byId: {
-        32 : {
-          id : 32,
-          liker : 11,
-          photo : 49
-        }
+      32 : {
+        id : 32,
+        liker : 11,
+        photo : 49
       }
     }
   },
