@@ -2,8 +2,6 @@
 
 ### Table of Contents:
 
-- [Postgres Database Schema](#postgres-database-schema)
-    - [Table of Contents:](#table-of-contents)
   - [**`Users`**](#users)
   - [**`Profiles`**](#profiles)
   - [**`Photos`**](#photos)
