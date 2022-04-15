@@ -3,105 +3,112 @@
   entities: {
     users : {
       byId : {
-        'userId1' : {
-          id : 'userId1',
-          username : 'applesauce'
-        },
-        'userId2' : {
-          id : 'userId2',
-          username : 'almond_butter'
+        'user1' : {
+          id : 'user1',
+          username : 'applesauce',
+          profile : 'profile1'
+          photos : [photo1, ...]
+          followers : [user2, ...]
+          following : [user3, ...]
         },
         ...
       },
-      allUsers: ['userId1', ...] 
+      allUsers: ['user1', ...] 
     },
     photos : {
       byId : {
-        'photoId1' : {
-          id : 'photoId1',
-          url : '/app/uploads/id/.../photo-name.jpeg',
+        'photo1' : {
+          id : 'photo1',
+          url : '/app/uploads/id/.../photo-name.jpeg', // correct path syntax?
           title : 'Untitled',
-          location : 'New York City',
-          poster : 'userId1'
+          description : '.......'
+          location : 'New York City', // how to store? use API?
+          poster : 'user1',
+          likes : ['like1', ...]
         },
         ...
       },
-      allPhotos: ['photoId1', ...]
+      allPhotos: ['photo1', ...]
     },
+    // do I need all join tables here?
     userProfiles : {
       byId : {
         'id1' : {
           id : 'id1',
-          userId : 'userId1',
-          profileId : 'profileId1'
+          profile : 'profile1'
+          user : 'user1',
         }, 
         ...
       },
       allProfiles : ['id1', ...]
-    }
+    },
     userPhotos : {
       byId : {
         'id1' : {
           id : 'id1',
-          userId : 'userId1',
-          photoId : 'photoId1'
+          photo : 'photo1'
+          poster : 'user1',
         }, 
         ...
       },
       allPhotos : ['id1', ...],
-    }
+    },
     userFollows : {
       byId : {
-        'followId1' : {
-          id : 'followId1',
-          followerId : 'userId1',
-          followeeId : 'userId2'
+        'follow1' : {
+          id : 'follow1',
+          follower : 'user1',
+          followee : 'user2'
         }, 
       ...
       },
-      allFollows : ['followId1', ...]
+      allFollows : ['follow1', ...]
     },
     photoLikes : {
       byId: {
-        'likeId1' : {
-          id : 'likeId1',
-          likerId : 'userId2',
-          photoId : 'photoId1'
+        'like1' : {
+          id : 'like1',
+          liker : 'user2',
+          photo : 'photo1'
         },
         ...
       },
-      allLikes : ['likeId1', ...]
-    },
+      allLikes : ['like1', ...]
+    }
   },
   ui : {
     guestMode : true/false,
-    mobileUi : true/false
+    mobileUi : true/false,
     lazyLoadingAnimation : true/false,
     loadingSpinner : true/false,
     modalOpen : true/false,
-    uiError : true/false,
-  }
+    uiError : true/false
+  },
   errors : {
-    loginForm : [
+    loginForm : 
+    [
       'Incorrect username and/or password', 
       'Field cannot be blank'
       'Passwords do not match'
       'Invalid email address'
-      ],
-    photoForm : [
+    ],
+    photoForm : 
+    [
       'Image too large, maximum size is 150MB', 
       'Required file type, supported files: .png, .jpg, .jpeg',
       'Field cannot be blank'
-      ],
-    featureMissing : [
+    ],
+    featureMissing : 
+    [
       'This feature is still in development, sorry!'
-      ]
-    membersOnly : [
+    ],
+    membersOnly : 
+    [
       'Join the 5000px community',
     ]
   },
   currentSession: { 
-    user : 'userId1' 
+    user : 'user1' 
   }
 }
 ```
