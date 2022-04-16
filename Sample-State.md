@@ -18,7 +18,7 @@
         title : 'Mesmerizing sunset',
         description : 'This sunset captures the profound beauty of mother nature',
         location : 'Montauk',
-        createdAt : '01-11-22'
+        createdAt : '01-11-22',
         userId : 24,
         likeIds : [11, 25, 42, ...],
         commentIds : [4, 8, 12, 55, ...],
@@ -28,7 +28,7 @@
     comments : {
       8 : {
         id : 8,
-        body : 'Great job on the composition, but the edit...',
+        body : 'Great job on the composition!',
         userId : 24,
         photoId : 21,
         createdAt : '02-20-22'
@@ -38,7 +38,7 @@
     userProfiles : {
       14 : {
         id : 14,
-        profile : 'profile1'
+        profile : 'profile1',
         user : 1,
         createdAt : '04-14-22'
       }, 
@@ -48,7 +48,7 @@
       15 : {
         id : 15,
         photo : 11,
-        poster : 2,
+        poster : 2
       }
     },
     userFollows : {
@@ -78,8 +78,8 @@
     loginForm : 
     [
       'Incorrect username and/or password', 
-      'Field cannot be blank'
-      'Passwords do not match'
+      'Field cannot be blank',
+      'Passwords do not match',
       'Invalid email address'
     ],
     photoForm : 
