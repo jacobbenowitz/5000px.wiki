@@ -10,6 +10,7 @@
     - [**`likes`**](#likes)
     - [**`follows`**](#follows)
   - [Static Route](#static-route)
+    - [`/`](#)
 
 <br>
 
