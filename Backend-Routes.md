@@ -65,6 +65,10 @@
 
 ## Static Route
 
+### `/` 
+
+*Landing Page*
+
 | request | path | controller                   | details        |
 | ------- | ---- | :--------------------------- | -------------- |
 | `GET`   | `/`  | `StaticPagesController#root` | hook into root |
