@@ -1,4 +1,4 @@
-# Frontent Routes & Components
+# Frontent Routes and Components
 
 ### Table of Contents
 - [Frontent Routes & Components](#frontent-routes--components)
