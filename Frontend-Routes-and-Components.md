@@ -1,7 +1,8 @@
 # Frontent Routes & Components
 
-Table of Contents
+### Table of Contents
 - [Frontent Routes & Components](#frontent-routes--components)
+    - [Table of Contents](#table-of-contents)
   - [Component Hierarchy](#component-hierarchy)
   - [When Logged Out](#when-logged-out)
   - [When Logged In](#when-logged-in)
@@ -14,7 +15,7 @@ Table of Contents
 ├── Root
 │   ├── App
 │   │   ├── MainNav
-│   ├── ( MainComponent )
+│   │   ├── ( MainComponent )
 ├── Footer
 ```
 
