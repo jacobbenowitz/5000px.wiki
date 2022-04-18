@@ -57,8 +57,8 @@ Table of Contents
 
 ## Modals
 
-| name        | function                       |
-| :---------- | :----------------------------- |
-| **error**   | Display all errors             |
-| **upgrade** | Upgrade membership             |
-| **welcome** | Welcome new user, project info |
+| name          | function                       |
+| :------------ | :----------------------------- |
+| **`error`**   | Display all errors             |
+| **`upgrade`** | Upgrade membership             |
+| **`welcome`** | Welcome new user, project info |
