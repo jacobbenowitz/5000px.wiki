@@ -36,8 +36,10 @@
 - `has_many photos`
 - `has_many follows`
 - `has_many followers`
+- `has_many comments_made`
+- `has_many liked_photos`
 - `has_many likes, through: photos`
-- `has_many comments, through: photos`
+- `has_many comments_received, through: photos`
 
 <br>
 
