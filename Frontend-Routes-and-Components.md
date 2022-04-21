@@ -46,7 +46,7 @@
 | **`/profile/settings`**                      | `SessionForm` <br> `ProfileForm`                                                             |
 | **`/profiles/:userId/galleries`**            | `ProfileHeader` <br>  `PhotoGalleryIndex > PhotoGalleryIndexItem`                            |
 | **`/profiles/:userId/galleries/:galleryId`** | `GalleryHeader` <br>  `PhotoGrid > PhotoGridItem`                                            |
-| **`/photos/upload`**                         | `UploadForm` >   `PhotoDetailsForm`                                                          |
+| **`/photos/upload`**                         | `UploadForm > PhotoDetailsForm`                                                              |
 | **`/photos/:photoId`**                       | `SinglePhotoGrid` <br> `PhotoDetails` <br> `CommentsIndex > CommentForm`                     |
 | **`/photos/:photoId/edit`**                  | `PhotoForm`                                                                                  |
 | **`/upcoming`**                              | `PhotoGrid > PhotoGridItem`                                                                  |

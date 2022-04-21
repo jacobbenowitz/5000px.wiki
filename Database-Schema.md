@@ -1,15 +1,14 @@
 # Postgres Database Schema
 
 ### Table of Contents:
-
+- [Postgres Database Schema](#postgres-database-schema)
+    - [Table of Contents:](#table-of-contents)
   - [**`Users`**](#users)
   - [**`Profiles`**](#profiles)
   - [**`Photos`**](#photos)
   - [**`Comments`**](#comments)
   - [**`Follows`**](#follows)
   - [**`PhotoLikes`**](#photolikes)
-  - [**`UserProfiles`**](#userprofiles)
-  - [**`UserPhotos`**](#userphotos)
   
 <br>
 
