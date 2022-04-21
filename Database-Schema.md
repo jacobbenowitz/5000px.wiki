@@ -30,15 +30,14 @@
 `Users` details:
 
 - indexed on `username, unique: true`
+- indexed on `email, unique: true`
 - indexed on `session_token, unique: true`
-- `gender inclusion: { in: ['Male', 'Female', 'Not specified']}`
+- `has_one profile`
 - `has_many photos`
-- `has_many likes`
-- `has_many comments`
 - `has_many follows`
 - `has_many followers`
-- `has_many userPhotos`
-- `has_one profile`
+- `has_many likes, through: photos`
+- `has_many comments, through: photos`
 
 <br>
 
@@ -70,6 +69,7 @@
 
 - indexed on `user_id`
 - `user_id` references `Users`
+- `gender inclusion: { in: ['Male', 'Female', 'Not specified']}`
 - `belongs_to user`
 
 <br>
@@ -95,8 +95,9 @@
 - indexed on `user_id`
 - `user_id` references `Users`
 - `belongs_to user`
+- `has_many comments`
 - `has_many likes`
-- `has_many likers`
+- `has_many likers, through: likes`
 
 <br>
 
@@ -165,7 +166,7 @@
 - `belongs_to photo`
 
 
-## **`UserProfiles`**
+<!-- ## **`UserProfiles`**
 
 *Joins table*
 
@@ -181,23 +182,4 @@
 
 - indexed on `user_id`
 - `profile_id `references `Profiles`
-- `user_id` references `Users`
-
-
-## **`UserPhotos`**
-
-*Joins table*
-
-| column name      | data type | details                        |
-| :--------------- | :-------- | :----------------------------- |
-| **`id`**         | integer   | not null, primary key          |
-| **`user_id`**    | integer   | not null, indexed, foreign key |
-| **`photo_id`**   | integer   | not null, indexed, foreign key |
-| **`created_at`** | datetime  | not null                       |
-| **`updated_at`** | datetime  | not null                       |
-
-`UserPhotos` details:
-
-- indexed on `user_id`
-- `photo_id `references `Photos`
-- `user_id` references `Users`
+- `user_id` references `Users` -->
