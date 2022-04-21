@@ -1,7 +1,7 @@
 # Frontent Routes and Components
 
 ### Table of Contents
-- [Frontent Routes & Components](#frontent-routes--components)
+- [Frontent Routes and Components](#frontent-routes-and-components)
     - [Table of Contents](#table-of-contents)
   - [Component Hierarchy](#component-hierarchy)
   - [When Logged Out](#when-logged-out)
@@ -24,13 +24,14 @@
 ---
 
 ## When Logged Out
-| path            | component(s)                      |
-| :-------------- | :-------------------------------- |
-| **`/`**         | `LandingPage`                     |
-| **`/signup`**   | `SessionForm >  profileForm`      |
-| **`/upcoming`** | `PhotoGallery > PhotoGalleryItem` |
-| **`/popular`**  | `PhotoGallery > PhotoGalleryItem` |
-| **`/editors`**  | `PhotoGallery > PhotoGalleryItem` |
+| path            | component(s)                 |
+| :-------------- | :--------------------------- |
+| **`/`**         | `LandingPage`                |
+| **`/signup`**   | `SessionForm >  profileForm` |
+| **`/login`**    | `SessionForm`                |
+| **`/upcoming`** | `PhotoGrid > PhotoGridItem`  |
+| **`/popular`**  | `PhotoGrid > PhotoGridItem`  |
+| **`/editors`**  | `PhotoGrid > PhotoGridItem`  |
 
 <br>
 
@@ -38,19 +39,19 @@
 
 ## When Logged In
 
-| path                        | component(s)                                                                                       |
-| :-------------------------- | :------------------------------------------------------------------------------------------------- |
-| **`/`**                     | `PhotoIndex` <br> `FeaturedUsersGallery > FeaturedUserCard` <br> `PhotoGallery > PhotoGalleryItem` |
-| **`/login`**                | `SessionForm`                                                                                      |
-| **`/profiles/:userId`**     | `ProfileComponent` <br>  `PhotoGallery > PhotoGalleryItem`                                         |
-| **`/profile/settings`**     | `SessionForm` > `profileForm`                                                                      |
-| **`/photos/upload`**        | `UploadForm`                                                                                       |
-| **`/photos/:photoId`**      | `SinglePhotoGallery` <br>  `PhotoDetails` <br> `CommentsIndex > CommentForm`                       |
-| **`/photos/new`**           | `PhotoForm`                                                                                        |
-| **`/photos/:photoId/edit`** | `PhotoForm`                                                                                        |
-| **`/upcoming`**             | `PhotoGallery > PhotoGalleryItem`                                                                  |
-| **`/popular`**              | `PhotoGallery > PhotoGalleryItem`                                                                  |
-| **`/editors`**              | `PhotoGallery > PhotoGalleryItem`                                                                  |
+| path                                         | component(s)                                                                                 |
+| :------------------------------------------- | :------------------------------------------------------------------------------------------- |
+| **`/`**                                      | `PhotoIndex` <br> `FeaturedUsersGallery > FeaturedUserCard` <br> `PhotoGrid > PhotoGridItem` |
+| **`/profiles/:userId`**                      | `ProfileHeader` <br>  `PhotoGrid > PhotoGridItem`                                            |
+| **`/profile/settings`**                      | `SessionForm` <br> `ProfileForm`                                                             |
+| **`/profiles/:userId/galleries`**            | `ProfileHeader` <br>  `PhotoGalleryIndex > PhotoGalleryIndexItem`                            |
+| **`/profiles/:userId/galleries/:galleryId`** | `GalleryHeader` <br>  `PhotoGrid > PhotoGridItem`                                            |
+| **`/photos/upload`**                         | `UploadForm` >   `PhotoDetailsForm`                                                          |
+| **`/photos/:photoId`**                       | `SinglePhotoGrid` <br> `PhotoDetails` <br> `CommentsIndex > CommentForm`                     |
+| **`/photos/:photoId/edit`**                  | `PhotoForm`                                                                                  |
+| **`/upcoming`**                              | `PhotoGrid > PhotoGridItem`                                                                  |
+| **`/popular`**                               | `PhotoGrid > PhotoGridItem`                                                                  |
+| **`/editors`**                               | `PhotoGrid > PhotoGridItem`                                                                  |
 
 <br>
 
