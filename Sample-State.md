@@ -9,7 +9,6 @@
         followers : [3, 15, ...],
         following : [2, 12, 14, ...] 
       },
-      allUsers : [1, 2, 3, ...] 
     },
     photos : {
       11 : {
@@ -42,14 +41,6 @@
         user : 1,
         createdAt : '04-14-22'
       }, 
-      allProfiles : [1, 2, 3, ...]
-    },
-    userPhotos : {
-      15 : {
-        id : 15,
-        photo : 11,
-        poster : 2
-      }
     },
     userFollows : {
       45 : {
