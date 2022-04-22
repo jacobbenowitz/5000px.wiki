@@ -28,7 +28,7 @@ ___
 | :------------ | :------- | :------ |
 | 2 days        | tbd      | pending |
 
-- [ ]  **Users can create new account and login with credentials**
+- [x]  **Users can create new account and login with credentials**
   - [ ]  Guest/demo login option
 - [ ]  **User authentication**
   - [ ]  Error handling
