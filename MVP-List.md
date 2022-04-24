@@ -29,11 +29,13 @@ ___
 | 2 days        | tbd      | pending |
 
 - [x]  **Users can create new account and login with credentials**
-  - [x]  Guest/demo acount option
-- [ ]  **User authentication**
-  - [ ]  Error handling
+  - [x]  Guest/demo account option
+- [x]  **User authentication**
+  - [x]  Error handling
 - [ ]  **Splash Page**
-  <!-- - [ ]  [details] -->
+    [x]  [Hero]
+    [x]  [Details section]
+    [x]  [Editors Choice]
 - [ ]  **Users can edit their account details**
   - [ ]  Email, username, and password
 - [ ]  **Main navigation header**
@@ -45,7 +47,7 @@ ___
 - [ ]  **Adequate styling**
   - [x]  Login page
   - [x]  Signup page
-  - [ ]  Splash page
+  - [x]  Splash page
   - [x]  Main navigation header
 - [ ]  **Smooth, bug-free navigation**
   - [x]  Creating a new account
