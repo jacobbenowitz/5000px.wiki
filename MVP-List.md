@@ -29,7 +29,7 @@ ___
 | 2 days        | tbd      | pending |
 
 - [x]  **Users can create new account and login with credentials**
-  - [ ]  Guest/demo login option
+  - [x]  Guest/demo acount option
 - [ ]  **User authentication**
   - [ ]  Error handling
 - [ ]  **Splash Page**
@@ -40,18 +40,17 @@ ___
   - [ ]  Site logo
   - [ ]  Navigation links:
     - [ ]  Dropdowns: Discover, Licensing
-    - [ ]  Links: NFT Vault, Memberships, Quests, Blog
-    - [ ]  Sign Up, Log In buttons (guests only)
+    - [x]  Sign Up, Log In buttons (guests only)
     - [ ]  Upload button (logged-in users only)
 - [ ]  **Adequate styling**
-  - [ ]  Login page
-  - [ ]  Signup page
+  - [x]  Login page
+  - [x]  Signup page
   - [ ]  Splash page
-  - [ ]  Main navigation header
+  - [x]  Main navigation header
 - [ ]  **Smooth, bug-free navigation**
-  - [ ]  Creating a new account
-  - [ ]  Logging in
-  - [ ]  User settings page, forms
+  - [x]  Creating a new account
+  - [x]  Logging in
+  - [ ]  User settings page
 - [ ]  **Adequate and appropriate seeds to demonstrate the feature**
 
   
