@@ -52,7 +52,7 @@ ___
   - [x]  Signup page
   - [x]  Splash page
   - [x]  Main navigation header
-- [ ]  **Smooth, bug-free navigation**
+- [x]  **Smooth, bug-free navigation**
   - [x]  Creating a new account
   - [x]  Logging in
   - [x]  User settings page
