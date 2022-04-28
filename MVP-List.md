@@ -32,19 +32,21 @@ ___
   - [x]  Guest/demo account option
 - [x]  **User authentication**
   - [x]  Error handling
-- [ ]  **Splash Page**
-    [x]  [Hero]
-    [x]  [Details section]
-    [x]  [Editors Choice]
-- [ ]  **Users can edit their account details**
+- [x]  **Splash Page**
+  - [x]  [Hero]
+  - [x]  [Details section]
+  - [x]  [Editors Choice]
+- [ ]  **Users can add and edit their account details**
   - [ ]  Email, username, and password
-- [ ]  **Main navigation header**
-  - [ ]  Site logo
-  - [ ]  Navigation links:
-    - [ ]  Dropdowns: Discover, Licensing
+  - [x]  Profile information
+- [x]  **Main navigation**
+  - [x]  Header & Footer
+  - [x]  Site logo
+  - [x]  Navigation links:
+    - [x]  Dropdown: Discover
     - [x]  Sign Up, Log In buttons (guests only)
-    - [ ]  Upload button (logged-in users only)
-- [ ]  **Adequate styling**
+    - [x]  Upload button (logged-in users only)
+- [x]  **Adequate styling**
   - [x]  Login page
   - [x]  Signup page
   - [x]  Splash page
