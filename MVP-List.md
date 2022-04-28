@@ -33,11 +33,12 @@ ___
 - [x]  **User authentication**
   - [x]  Error handling
 - [x]  **Splash Page**
-  - [x]  [Hero]
-  - [x]  [Details section]
-  - [x]  [Editors Choice]
-- [ ]  **Users can add and edit their account details**
-  - [ ]  Email, username, and password
+  - [x]  Hero
+  - [x]  Details section
+  - [x]  Editors Choice
+  - [x]  Signup CTA
+  - [x]  Header and Footer
+- [x]  **Users can add and edit their account details**
   - [x]  Profile information
 - [x]  **Main navigation**
   - [x]  Header & Footer
@@ -54,8 +55,8 @@ ___
 - [ ]  **Smooth, bug-free navigation**
   - [x]  Creating a new account
   - [x]  Logging in
-  - [ ]  User settings page
-- [ ]  **Adequate and appropriate seeds to demonstrate the feature**
+  - [x]  User settings page
+- [x]  **Adequate and appropriate seeds to demonstrate the feature**
 
   
 <br>
