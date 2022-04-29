@@ -2,7 +2,10 @@ Welcome to the 5000px wiki!
 
 # 5000px Design Documents
 
-Live link:  &#f0c1; **[5000px](https://my5000px.herokuapp.com/#/)**
+Live link:
+<br>
+<img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/link.svg" width="16" height="16">
+**[5000px](https://my5000px.herokuapp.com/#/)**
 
 
 ### Wiki Contents:
