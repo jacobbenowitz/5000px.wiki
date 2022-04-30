@@ -5,7 +5,6 @@
       1 : {
         id : 1,
         username : 'johndoe',
-        photos : [8, 11, 32, 41, ...],
         followers : [3, 15, ...],
         following : [2, 12, 14, ...] 
       },
@@ -34,27 +33,13 @@
       },
       allComments : [1, 2, 3, ...]
     },
-    userProfiles : {
+    profiles : {
       14 : {
         id : 14,
-        profile : 'profile1',
-        user : 1,
-        createdAt : '04-14-22'
+        userId : 1,
+        createdAt : '04-14-22',
+        photos: [17, 55, 92, ...],
       }, 
-    },
-    userFollows : {
-      45 : {
-        id : 45,
-        follower : 3,
-        followee : 1
-      }
-    },
-    photoLikes : {
-      32 : {
-        id : 32,
-        liker : 11,
-        photo : 49
-      }
     }
   },
   ui : {
