@@ -2,9 +2,12 @@
 {
   entities: {
     users : {
-      1 : {
-        id : 1,
+      14 : {
+        id : 14,
+        profileId : 82,
         username : 'johndoe',
+        avatar : "https://5000px.s3.amazonaws.com/avatar.jpg",
+        photoIds: [17, 55, 92, ...],
         followers : [3, 15, ...],
         following : [2, 12, 14, ...] 
       },
@@ -12,12 +15,13 @@
     photos : {
       11 : {
         id : 11,
-        image : '../id/photo-name.jpg', // use AWS
+        photoUrl : '../id/photo-name.jpg', // use AWS
         title : 'Mesmerizing sunset',
         description : 'This sunset captures the profound beauty of mother nature',
         location : 'Montauk',
         createdAt : '01-11-22',
         userId : 24,
+        profileId : 43,
         likeIds : [11, 25, 42, ...],
         commentIds : [4, 8, 12, 55, ...],
       },
@@ -34,11 +38,22 @@
       allComments : [1, 2, 3, ...]
     },
     profiles : {
-      14 : {
-        id : 14,
-        userId : 1,
-        createdAt : '04-14-22',
-        photoIds: [17, 55, 92, ...],
+      53 : {
+        id : 53,
+        userId : 13,
+        first_name : "Jane",
+        last_name : "Smith",
+        gender : "Female",
+        about : "Nature photographer with a passion for hiking",
+        birthday : "2000-01-01",
+        city : "Dobbs Ferry",
+        country : "United States",
+        cameras : "Cannon EOS 5DS",
+        instagramUrl : "https://www.instagram.com/",
+        websiteUrl : "https://www.jacobbenowitz.com",
+        lenses : "EF 70-200mm f/4.0",
+        cover : "https://my5000px.s3.amazonaws.com/nature.jpg",
+        createdAt : '04-14-22'
       }, 
     }
   },
@@ -53,20 +68,11 @@
   errors : {
     loginForm : 
     [
-      'Incorrect username and/or password', 
-      'Field cannot be blank',
-      'Passwords do not match',
-      'Invalid email address'
+      'Incorrect username and/or password'
     ],
     photoForm : 
     [
-      'Image too large, maximum size is 150MB', 
-      'Required file type, supported files: .png, .jpg, .jpeg',
-      'Field cannot be blank'
-    ],
-    featureMissing : 
-    [
-      'This feature is still in development, sorry!'
+      'Image too large, maximum size is 150MB'
     ],
     membersOnly : 
     [
@@ -74,7 +80,8 @@
     ]
   },
   currentSession: { 
-    user : 23 
+    id: 23,
+    profile: 31
   }
 }
 ```

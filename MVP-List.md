@@ -1,11 +1,12 @@
+
 # Minimum Viable Product Feature List
 
 - [Minimum Viable Product Feature List](#minimum-viable-product-feature-list)
     - [1 | User Accounts, Authentication, & Splash Page](#1--user-accounts-authentication--splash-page)
     - [2 | Post Pictures](#2--post-pictures)
-    - [3 | Follows](#3--follows)
-    - [4 | Home Feed, Discover](#4--home-feed-discover)
-    - [5 | Profile Page](#5--profile-page)
+    - [3 | Profile Page](#3--profile-page)
+    - [4 | Follows](#4--follows)
+    - [5 | Home Feed, Discover](#5--home-feed-discover)
     - [6 | Hosting on Heroku](#6--hosting-on-heroku)
     - [7 | A production README](#7--a-production-readme)
 - [Bonus MVP's](#bonus-mvps)
@@ -71,16 +72,16 @@ ___
 | :------------ | :------- | :------ |
 | 2-3 days      | tbd      | pending |
 
-- [ ]  **Users can upload and post pictures**
+- [x]  **Users can upload and post pictures**
+  - [x]  Upload photo form
 - [ ]  **Users can view pictures**
+  - [ ]  Photo show page
 - [ ]  **Users can edit and delete their own photos**
 - [ ]  **Profile page gallery**
   - [ ]  Responsive layouts for:
     - [ ]  Desktop: 6 wide max, 4 min
     - [ ]  Tablet: 3 wide
     - [ ]  Mobile: 2 wide, 1 min (mix of both)
-  - [ ]  Card carousel: Featured photographers (home feed)
-  - [ ]  2 and 3 wide full-width image galleries for featured content (home feed)
 - [ ]  **Adequate styling**
   - [ ]  Single image viewer on image show page
     - [ ]  Fullscreen option
@@ -92,65 +93,11 @@ ___
 - [ ]  **Smooth, bug-free navigation**
 - [ ]  **Adequate and appropriate seeds to demonstrate the feature**
 
+<br>
+
 ___
 
-### 3 | Follows
-
-*[Create, Read, Destroy]*
-
-| Time Allotted | Deadline | Status  |
-| :------------ | :------- | :------ |
-| 0.5 - 1 day   | tbd      | pending |
-
-- [ ]  **Users are able to follow other users**
-  - [ ]  View follower’s photos in your home feed
-- [ ]  **View count of total followers and total following**
-- [ ]  **View list of all followers and following** (modal)
-  - [ ]  Able to follow or unfollow each user (button)
-- [ ]  **Adequate styling**
-  - [ ]  Follow and unfollow buttons
-  - [ ]  Followers and following lists (modals)
-  - [ ]  Total count components on profile page
-- [ ]  **Smooth, bug-free navigation**
-- [ ]  **Adequate and appropriate seeds to demonstrate the feature**
-
-____
-
-### 4 | Home Feed, Discover
-
-*[Create, Read, Destroy]*
-
-| Time Allotted | Deadline | Status  |
-| :------------ | :------- | :------ |
-| 2-3 day(s)    | tbd      | pending |
-
-
-- [ ]  **User Home Feed**
-  - [ ]  Upgrade now banner / modal
-  - [ ]  Featured users carousel
-  - [ ]  Followed users content
-    - [ ]  Recent posts
-    <!-- - [ ]  Recent galleries -->
-  - [ ]  Explore the community section
-- [ ]  **Disover Pages**
-  - [ ]  Popular photos
-  - [ ]  Upcoming photos
-  - [ ]  Fresh photos
-  - [ ]  Editors Choice
-- [ ]  **Lazy-loading animation**
-  - [ ]  Animate image placeholders while fetching more images
-  - [ ]  Trigger when bottom of page content reached (scroll)
-- [ ]  **Adequate styling**
-  - [ ]  Masonry image grids
-  - [ ]  Home feed - desktop
-  - [ ]  Home feed - mobile
-  - [ ]  Discover pages - desktop
-  - [ ]  Discover pages - mobile
-- [ ]  **Smooth, bug-free navigation**
-- [ ]  **Adequate and appropriate seeds to demonstrate the feature**
-
-
-### 5 | Profile Page
+### 3 | Profile Page
 
 *[Create, Read, Update, Destroy]*
 
@@ -189,6 +136,71 @@ ____
 - [ ]  **Smooth, bug-free navigation**
 - [ ]  **Adequate and appropriate seeds to demonstrate the feature**
 
+<br>
+
+___
+
+### 4 | Follows
+
+*[Create, Read, Destroy]*
+
+| Time Allotted | Deadline | Status  |
+| :------------ | :------- | :------ |
+| 0.5 - 1 day   | tbd      | pending |
+
+- [ ]  **Users are able to follow other users**
+  - [ ]  View follower’s photos in your home feed
+- [ ]  **View count of total followers and total following**
+- [ ]  **View list of all followers and following** (modal)
+  - [ ]  Able to follow or unfollow each user (button)
+- [ ]  **Adequate styling**
+  - [ ]  Follow and unfollow buttons
+  - [ ]  Followers and following lists (modals)
+  - [ ]  Total count components on profile page
+- [ ]  **Smooth, bug-free navigation**
+- [ ]  **Adequate and appropriate seeds to demonstrate the feature**
+
+<br>
+
+____
+
+### 5 | Home Feed, Discover
+
+*[Create, Read, Destroy]*
+
+| Time Allotted | Deadline | Status  |
+| :------------ | :------- | :------ |
+| 2-3 day(s)    | tbd      | pending |
+
+
+- [ ]  **User Home Feed**
+  - [ ]  Upgrade now banner
+  - [ ]  Featured users carousel
+  - [ ]  Followed users content
+    - [ ]  Recent posts
+    <!-- - [ ]  Recent galleries -->
+  - [ ]  Explore the community section
+- [ ]  **Disover Pages**
+  - [ ]  Popular photos
+  - [ ]  Upcoming photos
+  - [ ]  Fresh photos
+  - [ ]  Editors Choice
+- [ ]  **Lazy-loading animation**
+  - [ ]  Animate image placeholders while fetching more images
+  - [ ]  Trigger when bottom of page content reached (scroll)
+- [ ]  **Adequate styling**
+  - [ ]  Masonry image grids
+  - [ ]  Home feed - desktop
+  - [ ]  Home feed - mobile
+  - [ ]  Discover pages - desktop
+  - [ ]  Discover pages - mobile
+- [ ]  **Smooth, bug-free navigation**
+- [ ]  **Adequate and appropriate seeds to demonstrate the feature**
+
+<br>
+
+___
+
 
 ### 6 | Hosting on Heroku
 
@@ -200,7 +212,11 @@ ____
 
 - [x]  Create rails project
 - [x]  Git repo
-- [ ]  Upload rails project to Heroku
+- [x]  Upload rails project to Heroku
+
+<br>
+
+___
 
 
 ### 7 | A production README
@@ -218,7 +234,9 @@ ____
 - [ ]  Code snippets to highlight your best code (markdown code snippets, NOT screenshots)
 - [ ]  Table of Contents with anchor headers
 
-___
+<br>
+<br>
+
 
 # Bonus MVP's
 
@@ -236,6 +254,8 @@ ___
 - [ ]  **Smooth, bug-free navigation**
 - [ ]  **Adequate and appropriate seeds to demonstrate the feature**
 
+<br>
+
 ### 9 | Landing Page
 
 *[Create, Read, Destroy]*
@@ -244,13 +264,14 @@ ___
 | :------------ | :------- | :------ |
 | 0.5 - 1 day   | tbd      | pending |
 
-- [ ]  **Landing page only for logged-out users**
-  - [ ]  Hero image with H1, tagline, sign up / demo buttons
-  - [ ]  Info about the developer
-  - [ ]  Editors Choice
-  - [ ]  Join our community today
-- [ ]  **Smooth, bug-free navigation**
-- [ ]  **Adequate and appropriate seeds to demonstrate the feature**
+- [x]  **Landing page only for logged-out users**
+  - [x]  Hero image with H1, tagline, sign up / demo buttons
+  - [x]  Info about the developer
+  - [x]  Editors Choice
+  - [x]  Join our community today
+- [x]  **Smooth, bug-free navigation**
+
+<br>
 
 ### 10 | Tags
 
@@ -268,6 +289,8 @@ ___
   - [ ]  When viewing on photo show page or gallery
 - [ ]  **Smooth, bug-free navigation**
 - [ ]  **Adequate and appropriate seeds to demonstrate the feature**
+
+<br>
 
 ### 11 | Search
 
@@ -292,6 +315,7 @@ ___
 - [ ]  **Smooth, bug-free navigation**
 - [ ]  **Adequate and appropriate seeds to demonstrate the feature**
 
+<br>
 
 ### 12 | Discover Filters
 
@@ -305,6 +329,7 @@ ___
 - [ ]  **Smooth, bug-free navigation**
 - [ ]  **Adequate and appropriate seeds to demonstrate the feature**
 
+<br>
 
 ### 13 | Notifications
 
